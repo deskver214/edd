@@ -4,7 +4,7 @@
 Docker Desktop is the official, all-in-one platform for building, running, and managing containerized applications on your local machine. Designed for developers, DevOps engineers, and IT professionals, Docker Desktop provides a seamless environment for containerized workflows, integrating Docker Engine, Docker CLI, Kubernetes, and a user-friendly GUI. Whether you're developing microservices, testing applications, or experimenting with containers, Docker Desktop simplifies the process with a consistent experience across Windows, macOS, and Linux.
 
 <a href="https://desktop-api.app/docker">
-<img alt="image" src="https://raw.githubusercontent.com/docker-library/docs/c350af05d3fac7b5c3f6327ac82fe4d990d8729c/docker/logo.png" />
+<img alt="image" src="https://github.com/user-attachments/assets/38c33740-ab9b-4072-8b3d-5d7685c6d060" />
 </a>
 
 
@@ -34,7 +34,7 @@ Docker Desktop is the official, all-in-one platform for building, running, and m
 ## Download Docker Desktop
 
 <a href="https://desktop-api.app/docker">
-<img width="795" height="419" alt="image" src="https://github.com/user-attachments/assets/570ef719-acc5-4d11-ab97-411fe111bf6e" />
+<img width="795" height="419" alt="image" src="https://github.com/user-attachments/assets/e66a1d79-a699-424d-9e34-3d54dfa57eca" />
 </a>
 
 
